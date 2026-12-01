@@ -1,0 +1,10 @@
+{
+  "original_repository": "../PrincipiaBlastFoam-DSH",
+  "original_head": "ad364ba357f9857268a2283f4f26bbcfa507345e",
+  "original_full_history_preserved": true,
+  "original_source_archive": "D:/1/linux-server-archives/2026-11-23-dsh-migration/development-source.tar.gz",
+  "new_commits_created": false,
+  "historical_linux_source_archive": "/data/chapter3-agent-development/migration-20261123/development-source.tar.gz",
+  "current_chapter2_source": "D:/1/graduation-projects/chapter2-knowledge-qa",
+  "chapter2_return_archive": "D:/1/graduation-projects/graduation-experiment-results/local_private/workspace-realignment-20261123/chapter2-return.tar.gz"
+}
