@@ -5,7 +5,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib import font_manager
 
-NAMES=dict(graph='来源图谱检索',bm25='BM25',e5='E5',bge_m3='BGE-M3',bm25_e5='BM25+E5',bm25_bge_m3='BM25+BGE-M3',bm25_parent='BM25父上下文',basic='基础搜索',direct='直接回答',no_cross='去来源关联',no_aliases='去中文别名',no_traversal='关闭关系遍历',anchor_only='仅交付锚点')
+NAMES=dict(graph='来源图谱检索',bm25='BM25',e5='E5',bge_m3='BGE-M3',bm25_e5='BM25+E5',bm25_bge_m3='BM25+BGE-M3',bm25_parent='BM25父上下文',basic='基础搜索',direct='直接回答',no_cross='无跨源关联',no_aliases='无中文别名',no_traversal='无关系扩展',anchor_only='仅锚点原文')
 MAIN=list(NAMES)[:9]
 COLORS=dict(zip(NAMES,['#1f77b4','#ff7f0e','#2ca02c','#9467bd','#8c564b','#e377c2','#17becf','#bcbd22','#7f7f7f','#d62728','#aec7e8','#ffbb78','#98df8a']))
 MODEL_COLORS={'qwen3-8b':'#0072B2','qwen3-14b':'#E69F00','llama3.1-8b':'#009E73'}
