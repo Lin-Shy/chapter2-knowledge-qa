@@ -47,7 +47,7 @@ def load_model(logical_model,*,concurrency=None):
         base=v['QWEN_PROXY_BASE_URL'];key=v['QWEN_PROXY_API_KEY'];name='qwen3-14b'
         maximum=int(v.get('QWEN_PROXY_MAX_CONCURRENCY','20'))
     else:
-        v=settings(WORK/'.env.supercomputer')
+        v=settings(WORK/'.secrets'/'.env.supercomputer')
         if logical_model=='qwen3-8b':
             base=v['QWEN_SUPERCOMPUTER_BASE_URL'];key=v['QWEN_SUPERCOMPUTER_API_KEY']
             name=v['QWEN_SUPERCOMPUTER_MODEL'];maximum=int(v.get('QWEN_SUPERCOMPUTER_MAX_CONCURRENCY','8'))

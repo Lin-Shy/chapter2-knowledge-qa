@@ -55,7 +55,7 @@
       "auth_scheme": "Bearer",
       "key_env": "QWEN_SUPERCOMPUTER_API_KEY",
       "credential_files": [
-        "workspace:.env.supercomputer"
+        "workspace:.secrets/.env.supercomputer"
       ],
       "protocols": [
         "chat_completions"

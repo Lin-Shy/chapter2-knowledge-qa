@@ -95,7 +95,7 @@ def routed_client(model, folder, *, workload=None, settings_path=None, timeout=N
     if model == 'qwen3-14b':
         return RecordedProxyQwenClient(model, folder, settings_path, timeout or 180)
     if model in {'qwen3-8b', 'Qwen3-8B'}:
-        return SupercomputerQwenClient(model, folder, settings_path or WORKSPACE / '.env.supercomputer', timeout or 120)
+        return SupercomputerQwenClient(model, folder, settings_path or WORKSPACE / '.secrets' / '.env.supercomputer', timeout or 120)
     raise ValueError('Supported models: qwen3-8b, qwen3-14b')
 
 

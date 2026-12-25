@@ -14,7 +14,7 @@ from urllib.request import Request, ProxyHandler, build_opener
 from chapter2_qwen_limits import SUPERCOMPUTER_MAX_CONCURRENCY, concurrency_setting, endpoint_limiter
 
 
-DEFAULT_SETTINGS = Path(__file__).resolve().parents[3] / '.env.supercomputer'
+DEFAULT_SETTINGS = Path(__file__).resolve().parents[3] / '.secrets' / '.env.supercomputer'
 
 
 @dataclass(frozen=True)
